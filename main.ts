@@ -1,4 +1,6 @@
 // Fastest phone normalizer: messy international numbers on stdin,
+// (sixteen hand-checked cases: plus, 00 and 011 forms, trunk
+// zeros, vanity letters, extensions, bare calling codes),
 // one E.164 line per input on stdout. Node 22, no dependencies.
 //
 // Strategy: an explicit international marker (+, 00 or 011) makes
